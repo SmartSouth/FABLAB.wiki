@@ -24,6 +24,8 @@
 
 5. Connect the board with the USB cable.
 
+![ardu_libraries_manager](https://cloud.githubusercontent.com/assets/16908189/13905827/a0d0cf08-eec2-11e5-8aa7-c84ff12f0ca8.jpg)
+
 ## The anatomy of code
 
 Open a new sketch in the Arduino code editor and copy-paste the following sketch: [Blink.ino](https://github.com/SmartSouth/FABLAB/blob/master/Blink.ino) Upload the sketch! 
