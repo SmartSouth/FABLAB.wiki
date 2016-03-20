@@ -2,9 +2,9 @@
 
 ![Node MCU](http://www.seeedstudio.com/depot/images/113990105%201.jpg)
 
-1. [Setting up the software toolchain](https://github.com/SmartSouth/fablablondon/wiki/IoT-Taster-Fablab-London#setting-up-the-software-toolchain)
+1. [Setting up the software toolchain](https://github.com/SmartSouth/FABLAB/wiki/IoT-Taster-Fablab-London#setting-up-the-software-toolchain)
 
-2. [Social media and IoT: IFTTT](https://github.com/SmartSouth/fablablondon/wiki/IoT-Taster-Fablab-London#social-media-and-iot-ifttt)
+2. [Social media and IoT: IFTTT](https://github.com/SmartSouth/FABLAB/wiki#social-media-and-iot-ifttt)
 
 3. [The anatomy of code](https://github.com/SmartSouth/fablablondon/wiki/IoT-Taster-Fablab-London#blynk_app)
 
@@ -30,75 +30,8 @@
 
 ## Social media and IoT: IFTTT
 
-Copy and paster the following code to the Arduino IDE. 
+Register on ifttt.com copy and paster the following code to the Arduino IDE: [IFTTT.ino](https://github.com/SmartSouth/FABLAB/blob/master/IFTTT.ino)
 
-`#include <ESP8266WiFi.h>`
- 
-`const char* ssid     = "heisenberg";`
-`const char* password = "mrwhite13";`
- 
-`const char* host = "maker.ifttt.com";`
- 
-`void setup() {`
-  `Serial.begin(115200);`
-  `delay(100);`
- 
-  `// We start by connecting to a WiFi network`
- 
-  `Serial.println();`
-  `Serial.println();`
-  `Serial.print("Connecting to ");`
-  `Serial.println(ssid);`
-  
-  `WiFi.begin(ssid, password);`
-  
-  `while (WiFi.status() != WL_CONNECTED) {`
-    `delay(500);`
-    `Serial.print(".");`
-  `}`
- 
-  `Serial.println("");`
-  `Serial.println("WiFi connected");  `
-  `Serial.println("IP address: ");`
-  `Serial.println(WiFi.localIP());`
-`}`
- 
-`int value = 0;`
- 
-`void loop() {`
-  `delay(5000);`
-  `++value;`
- 
-  `Serial.print("connecting to ");`
-  `Serial.println(host);`
-  
-  `// Use WiFiClient class to create TCP connections`
-  `WiFiClient client;`
-  `const int httpPort = 80;`
-  `if (!client.connect(host, httpPort)) {`
-    `Serial.println("connection failed");`
-    `return;`
-  `}`
-  
-  `// We now create a URI for the request`
-  `String url = "trigger/{trigga}/with/key/rRB3V7RFkcBqqvNSPognn";`
-  `Serial.print("Requesting URL: ");`
-  `Serial.println(url);`
-  
-  `// This will send the request to the server`
-`client.print(String("POST ") + url + " HTTP/1.1\r\n" +`
-               `"Host: " + host + "\r\n" + `
-               `"Connection: close\r\n\r\n");`
-
-    `// Read all the lines of the reply from server and print them to Serial`
-  `while(client.available()){`
-    `String line = client.readStringUntil('\r');`
-    `Serial.print(line);`
-  `}`
-  
-  `Serial.println();`
-  `Serial.println("closing connection");`
-`}`
 
 ## The anatomy of code
 
