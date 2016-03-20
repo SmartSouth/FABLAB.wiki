@@ -26,6 +26,8 @@
 
 ## The anatomy of code
 
+Open a new sketch in the Arduino code editor and copy-paste the following sketch: [Blink.ino](https://github.com/SmartSouth/FABLAB/blob/master/Blink.ino) Upload the sketch! 
+
 ## Social media and IoT: IFTTT
 
 1. Register on ifttt.com and create a new 'recipe'. For the trigger, set the 'Maker' channel. You will need to add the channel and take note of the 'key' you get (which looks something like this: 'rRC7V7RFkcBqqvNoPoijnn'). 
