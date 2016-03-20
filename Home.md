@@ -28,12 +28,18 @@
 
 ## Social media and IoT: IFTTT
 
-Register on ifttt.com and create a new 'recipe'. For the trigger, set the 'Maker' channel. You will need to add the channel and take note of the 'key' you get (which looks something like this: 'rRC7V7RFkcBqqvNoPoijnn'). Copy and paste the following code to the Arduino IDE: [IFTTT.ino](https://github.com/SmartSouth/FABLAB/blob/master/IFTTT.ino) Update the WIFI network credentials (WIFI network name and password) and insert your key at the top of the code at 'const char *privateKey'. Upload the code and you're ready to go!
+1. Register on ifttt.com and create a new 'recipe'. For the trigger, set the 'Maker' channel. You will need to add the channel and take note of the 'key' you get (which looks something like this: 'rRC7V7RFkcBqqvNoPoijnn'). 
+
+2. Copy and paste the following code to the Arduino IDE: [IFTTT.ino](https://github.com/SmartSouth/FABLAB/blob/master/IFTTT.ino) 
+
+3. Update the WIFI network credentials (WIFI network name and password) and insert your key at the top of the code at 'const char *privateKey'. Upload the code and you're ready to go!
 
 ## Blynk_app
 
 1. Download and install the 'Blynk' app from your phones app store 
 
 2. Register when prompted
+
+3. Create a new project and email yourself the key! 
 
 ## An online dashboard: io.adafruit.com
