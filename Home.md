@@ -22,10 +22,8 @@
 
 ![ardu_libraries_manager](https://cloud.githubusercontent.com/assets/16908189/13905827/a0d0cf08-eec2-11e5-8aa7-c84ff12f0ca8.jpg)
 4. Download and install the USB driver from [https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
-
 5. Connect the board with the USB cable.
-
-6. 
+ 
 
 
 ## The anatomy of code
@@ -40,12 +38,8 @@ Write 'fablab' in the 'Event Name' field!
 ![ifttt3](https://cloud.githubusercontent.com/assets/16908189/13906114/cea165e2-eec6-11e5-9e60-7e5daf6283c0.jpg)
 In the 'Chose Action Channel' filed write 'gmail' and click 'Next'!
 ![ifttt4](https://cloud.githubusercontent.com/assets/16908189/13906135/2f10d7d2-eec7-11e5-86c7-2fe7c1cfe755.jpg)
-
-
 2.
-
 3. Copy and paste the following code to the Arduino IDE: [IFTTT.ino](https://github.com/SmartSouth/FABLAB/blob/master/IFTTT.ino) 
-
 4. Update the WIFI network credentials (WIFI network name and password) and insert your key at the top of the code at 'const char *privateKey'. Upload the code and you're ready to go!
 
 
