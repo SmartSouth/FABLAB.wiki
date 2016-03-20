@@ -2,7 +2,7 @@
 
 ![Node MCU](http://www.seeedstudio.com/depot/images/113990105%201.jpg)
 
-1. [Setting up the software toolchain](https://github.com/SmartSouth/FABLAB/wiki/IoT-Taster-Fablab-London#setting-up-the-software-toolchain)
+1. [Setting up the software toolchain](https://github.com/SmartSouth/FABLAB/wiki#setting-up-the-software-toolchain)
 
 2. [Social media and IoT: IFTTT](https://github.com/SmartSouth/FABLAB/wiki#social-media-and-iot-ifttt)
 
@@ -10,9 +10,7 @@
 
 4. [Blynk app](https://github.com/SmartSouth/FABLAB/wiki#blynk_app)
 
-
-
-5. [An online dashboard: io.adafruit.com](https://github.com/SmartSouth/fablablondon/wiki/IoT-Taster-Fablab-London#an-online-dashboard-ioadafruitcom)
+5. [An online dashboard: io.adafruit.com](https://github.com/SmartSouth/FABLAB/wiki#an-online-dashboard-ioadafruitcom)
 
 ## Setting up the software toolchain
 
