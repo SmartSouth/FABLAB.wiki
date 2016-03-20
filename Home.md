@@ -4,9 +4,9 @@
 
 1. [Setting up the software toolchain](https://github.com/SmartSouth/FABLAB/wiki#setting-up-the-software-toolchain)
 
-2. [Social media and IoT: IFTTT](https://github.com/SmartSouth/FABLAB/wiki#social-media-and-iot-ifttt)
+4. [The anatomy of code](https://github.com/SmartSouth/FABLAB/wiki#the-anatomy-of-code)
 
-3. [The anatomy of code](https://github.com/SmartSouth/FABLAB/wiki#the-anatomy-of-code)
+3. [Social media and IoT: IFTTT](https://github.com/SmartSouth/FABLAB/wiki#social-media-and-iot-ifttt)
 
 4. [Blynk app](https://github.com/SmartSouth/FABLAB/wiki#blynk_app)
 
@@ -24,14 +24,11 @@
 
 5. Connect the board with the USB cable.
 
-
+## The anatomy of code
 
 ## Social media and IoT: IFTTT
 
-Register on ifttt.com copy and paster the following code to the Arduino IDE: [IFTTT.ino](https://github.com/SmartSouth/FABLAB/blob/master/IFTTT.ino)
-
-
-## The anatomy of code
+Register on ifttt.com and create a new 'recipe'. For the trigger, set the 'Maker' channel. You will need to add the channel and take note of the 'key' you get (which looks something like this: 'rRC7V7RFkcBqqvNoPoijnn'). Copy and paste the following code to the Arduino IDE: [IFTTT.ino](https://github.com/SmartSouth/FABLAB/blob/master/IFTTT.ino) Update the WIFI network credentials (WIFI network name and password) and insert your key at the top of the code at 'const char *privateKey'. Upload the code and you're ready to go!
 
 ## Blynk_app
 
