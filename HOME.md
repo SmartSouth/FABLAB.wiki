@@ -15,12 +15,17 @@
 ## Setting up the software toolchain
 
 1. Download the Arduino IDE from <https://www.arduino.cc/en/Main/Software>
+
 2. Install the IDE and go to 'Settings' or 'Preferences' and copy-paste the following link to the '_Additional Board Manager URLs'_ field: http://arduino.esp8266.com/stable/package_esp8266com_index.json
 ![ifttt5](https://cloud.githubusercontent.com/assets/16908189/13906743/0b9ecb10-eed6-11e5-9450-fb0a2ad64c7a.jpg)
+
 3. Open Boards Manager from Sketch > Include Library > Manage Libraries menu and install esp8266 platform (and don't forget to select your ESP8266 board from Tools > Board menu after installation).
 ![ardu_libraries_manager](https://cloud.githubusercontent.com/assets/16908189/13905827/a0d0cf08-eec2-11e5-8aa7-c84ff12f0ca8.jpg)
+
 4. Download and install the USB driver from [https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
-5. Connect the board with the USB cable.
+
+5. Connect the board with the USB cable. The settings in 'Tools' menu should look like this:
+
 ![ardu_esp](https://cloud.githubusercontent.com/assets/16908189/13906766/91a8e0c4-eed6-11e5-8f76-20da6be84d03.jpg)
 
  
