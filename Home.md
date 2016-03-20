@@ -6,9 +6,9 @@
 
 2. [Social media and IoT: IFTTT](https://github.com/SmartSouth/FABLAB/wiki#social-media-and-iot-ifttt)
 
-3. [The anatomy of code](https://github.com/SmartSouth/FABLAB/wiki#IoT-Taster-Fablab-London#blynk_app)
+3. [The anatomy of code](https://github.com/SmartSouth/FABLAB/wiki#the-anatomy-of-code)
 
-4. [Blynk app](https://github.com/SmartSouth/FABLAB/wiki#IoT-Taster-Fablab-London#blynk_app)
+4. [Blynk app](https://github.com/SmartSouth/FABLAB/wiki#blynk_app)
 
 
 
